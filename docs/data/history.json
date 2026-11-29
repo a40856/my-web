@@ -1,9 +1,9 @@
 {
   "id": "history",
   "title": "股票觀察名單（History）",
-  "generatedAt": "2026-11-28T04:48:49.047Z",
-  "sourceFile": "final_stock_data-2026-11-28_0352.xlsx",
-  "download": "data/latest/history/final_stock_data-2026-11-28_0352.xlsx",
+  "generatedAt": "2026-11-29T03:51:46.228Z",
+  "sourceFile": "final_stock_data-2026-11-29_0300.xlsx",
+  "download": "data/latest/history/final_stock_data-2026-11-29_0300.xlsx",
   "rows": [
     [
       "Ticker",
@@ -117,7 +117,7 @@
       null,
       null,
       null,
-      "3.34431E+12"
+      "3.34691E+12"
     ],
     [
       "AMZN",
@@ -215,7 +215,7 @@
       null,
       null,
       null,
-      "1.23446E+12"
+      "1.23467E+12"
     ],
     [
       "WMT",
@@ -509,7 +509,7 @@
       null,
       null,
       null,
-      "3.2393E+11"
+      "3.3317E+11"
     ],
     [
       "UNH",
@@ -1002,20 +1002,6 @@
       "1.8908E+11"
     ],
     [
-      "NVO",
-      "Novo Nordisk ADR",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "1.8722E+11"
-    ],
-    [
       "ABT",
       "Abbott Laboratories",
       null,
@@ -1028,6 +1014,20 @@
       null,
       null,
       "1.8717E+11"
+    ],
+    [
+      "NVO",
+      "Novo Nordisk ADR",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "1.8554E+11"
     ],
     [
       "ARM",
