@@ -1,9 +1,9 @@
 {
   "id": "history",
   "title": "股票觀察名單（History）",
-  "generatedAt": "2026-12-05T04:34:28.947Z",
-  "sourceFile": "final_stock_data-2026-12-05_0332.xlsx",
-  "download": "data/latest/history/final_stock_data-2026-12-05_0332.xlsx",
+  "generatedAt": "2026-12-06T04:07:07.177Z",
+  "sourceFile": "final_stock_data-2026-12-06_0309.xlsx",
+  "download": "data/latest/history/final_stock_data-2026-12-06_0309.xlsx",
   "rows": [
     [
       "Ticker",
@@ -89,7 +89,7 @@
       null,
       null,
       null,
-      "3.46986E+12"
+      "3.4682E+12"
     ],
     [
       "NVDA",
@@ -215,7 +215,7 @@
       null,
       null,
       null,
-      "1.2369E+12"
+      "1.2365E+12"
     ],
     [
       "WMT",
@@ -1016,20 +1016,6 @@
       "1.8339E+11"
     ],
     [
-      "NVO",
-      "Novo Nordisk ADR",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "1.8297E+11"
-    ],
-    [
       "SHOP",
       "Shopify Inc",
       null,
@@ -1042,6 +1028,20 @@
       null,
       null,
       "1.8226E+11"
+    ],
+    [
+      "NVO",
+      "Novo Nordisk ADR",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "1.8197E+11"
     ],
     [
       "DE",
@@ -1184,20 +1184,6 @@
       "1.5045E+11"
     ],
     [
-      "CRM",
-      "Salesforce Inc",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "1.4833E+11"
-    ],
-    [
       "ISRG",
       "Intuitive Surgical Inc",
       null,
@@ -1238,6 +1224,20 @@
       null,
       null,
       "1.4415E+11"
+    ],
+    [
+      "CRM",
+      "Salesforce Inc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "1.4346E+11"
     ],
     [
       "NET",
@@ -2511,7 +2511,7 @@
       null,
       null,
       null,
-      "6700000000"
+      "6710000000"
     ],
     [
       "BROS",
@@ -2861,7 +2861,7 @@
       null,
       null,
       null,
-      "364660000"
+      "364650000"
     ],
     [
       "RR",
