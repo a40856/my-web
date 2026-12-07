@@ -1,9 +1,9 @@
 {
   "id": "history",
   "title": "股票觀察名單（History）",
-  "generatedAt": "2026-12-06T04:07:07.177Z",
-  "sourceFile": "final_stock_data-2026-12-06_0309.xlsx",
-  "download": "data/latest/history/final_stock_data-2026-12-06_0309.xlsx",
+  "generatedAt": "2026-12-07T04:23:06.696Z",
+  "sourceFile": "final_stock_data-2026-12-07_0312.xlsx",
+  "download": "data/latest/history/final_stock_data-2026-12-07_0312.xlsx",
   "rows": [
     [
       "Ticker",
@@ -89,7 +89,7 @@
       null,
       null,
       null,
-      "3.4682E+12"
+      "3.44383E+12"
     ],
     [
       "NVDA",
@@ -131,7 +131,7 @@
       null,
       null,
       null,
-      "2.75216E+12"
+      "2.75215E+12"
     ],
     [
       "TSM",
@@ -215,7 +215,7 @@
       null,
       null,
       null,
-      "1.2365E+12"
+      "1.23636E+12"
     ],
     [
       "WMT",
@@ -271,7 +271,7 @@
       null,
       null,
       null,
-      "7.9919E+11"
+      "7.9918E+11"
     ],
     [
       "AMD",
@@ -677,7 +677,7 @@
       null,
       null,
       null,
-      "2.6155E+11"
+      "2.6156E+11"
     ],
     [
       "TXN",
@@ -789,7 +789,7 @@
       null,
       null,
       null,
-      "2.3808E+11"
+      "2.3809E+11"
     ],
     [
       "GS",
@@ -803,7 +803,7 @@
       null,
       null,
       null,
-      "2.3637E+11"
+      "2.3638E+11"
     ],
     [
       "SAP",
@@ -1030,20 +1030,6 @@
       "1.8226E+11"
     ],
     [
-      "NVO",
-      "Novo Nordisk ADR",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "1.8197E+11"
-    ],
-    [
       "DE",
       "Deere & Co",
       null,
@@ -1167,7 +1153,7 @@
       null,
       null,
       null,
-      "1.5168E+11"
+      "1.516E+11"
     ],
     [
       "BX",
@@ -1184,6 +1170,20 @@
       "1.5045E+11"
     ],
     [
+      "CRM",
+      "Salesforce Inc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "1.4833E+11"
+    ],
+    [
       "ISRG",
       "Intuitive Surgical Inc",
       null,
@@ -1195,7 +1195,7 @@
       null,
       null,
       null,
-      "1.4616E+11"
+      "1.4615E+11"
     ],
     [
       "LMT",
@@ -1209,7 +1209,7 @@
       null,
       null,
       null,
-      "1.4487E+11"
+      "1.4486E+11"
     ],
     [
       "CB",
@@ -1226,8 +1226,8 @@
       "1.4415E+11"
     ],
     [
-      "CRM",
-      "Salesforce Inc",
+      "NVO",
+      "Novo Nordisk ADR",
       null,
       null,
       null,
@@ -1237,7 +1237,7 @@
       null,
       null,
       null,
-      "1.4346E+11"
+      "1.3795E+11"
     ],
     [
       "NET",
@@ -1349,7 +1349,7 @@
       null,
       null,
       null,
-      "1.3182E+11"
+      "1.3183E+11"
     ],
     [
       "SPOT",
@@ -1419,7 +1419,21 @@
       null,
       null,
       null,
-      "1.2447E+11"
+      "1.2202E+11"
+    ],
+    [
+      "MDT",
+      "Medtronic Plc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "1.2032E+11"
     ],
     [
       "PDD",
@@ -1464,20 +1478,6 @@
       "1.1663E+11"
     ],
     [
-      "MDT",
-      "Medtronic Plc",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "1.1535E+11"
-    ],
-    [
       "BKNG",
       "Booking Holdings Inc",
       null,
@@ -1503,7 +1503,7 @@
       null,
       null,
       null,
-      "1.0769E+11"
+      "1.0603E+11"
     ],
     [
       "REGN",
@@ -1839,7 +1839,7 @@
       null,
       null,
       null,
-      "71150000000"
+      "71170000000"
     ],
     [
       "RACE",
@@ -2133,7 +2133,7 @@
       null,
       null,
       null,
-      "33110000000"
+      "33120000000"
     ],
     [
       "ILMN",
@@ -2276,20 +2276,6 @@
       "21320000000"
     ],
     [
-      "CHTR",
-      "Charter Communications Inc",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "19380000000"
-    ],
-    [
       "RDDT",
       "Reddit Inc",
       null,
@@ -2302,6 +2288,20 @@
       null,
       null,
       "18810000000"
+    ],
+    [
+      "CHTR",
+      "Charter Communications Inc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "17200000000"
     ],
     [
       "SOFI",
@@ -2344,20 +2344,6 @@
       null,
       null,
       "16090000000"
-    ],
-    [
-      "DKNG",
-      "DraftKings Inc",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "15740000000"
     ],
     [
       "IONQ",
@@ -2458,6 +2444,20 @@
       "11100000000"
     ],
     [
+      "DKNG",
+      "DraftKings Inc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "8800000000"
+    ],
+    [
       "PRMB",
       "Primo Brands Corp",
       null,
@@ -2511,21 +2511,7 @@
       null,
       null,
       null,
-      "6710000000"
-    ],
-    [
-      "BROS",
-      "Dutch Bros Inc",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "6180000000"
+      "6690000000"
     ],
     [
       "IREN",
@@ -2554,6 +2540,20 @@
       null,
       null,
       "5290000000"
+    ],
+    [
+      "BROS",
+      "Dutch Bros Inc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "4880000000"
     ],
     [
       "CRSP",
@@ -2763,7 +2763,7 @@
       null,
       null,
       null,
-      "1530000000"
+      "1460000000"
     ],
     [
       "TDOC",
@@ -2819,7 +2819,7 @@
       null,
       null,
       null,
-      "958740000"
+      "743730000"
     ],
     [
       "UMAC",
@@ -2833,7 +2833,7 @@
       null,
       null,
       null,
-      "600620000"
+      "600600000"
     ],
     [
       "NNE",
@@ -2847,7 +2847,7 @@
       null,
       null,
       null,
-      "462620000"
+      "462610000"
     ],
     [
       "ASPI",
@@ -2861,7 +2861,7 @@
       null,
       null,
       null,
-      "364650000"
+      "364640000"
     ],
     [
       "RR",
