@@ -1,9 +1,9 @@
 {
   "id": "history",
   "title": "股票觀察名單（History）",
-  "generatedAt": "2026-12-19T02:24:48.730Z",
-  "sourceFile": "final_stock_data-2026-12-19_0109.xlsx",
-  "download": "data/latest/history/final_stock_data-2026-12-19_0109.xlsx",
+  "generatedAt": "2026-12-20T02:04:08.819Z",
+  "sourceFile": "final_stock_data-2026-12-20_0040.xlsx",
+  "download": "data/latest/history/final_stock_data-2026-12-20_0040.xlsx",
   "rows": [
     [
       "Ticker",
@@ -89,7 +89,7 @@
       null,
       null,
       null,
-      "3.43683E+12"
+      "3.43143E+12"
     ],
     [
       "NVDA",
@@ -215,21 +215,7 @@
       null,
       null,
       null,
-      "1.2244E+12"
-    ],
-    [
-      "MU",
-      "Micron Technology Inc",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "1.03291E+12"
+      "1.2236E+12"
     ],
     [
       "WMT",
@@ -244,6 +230,20 @@
       null,
       null,
       "9.6431E+11"
+    ],
+    [
+      "MU",
+      "Micron Technology Inc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "9.1173E+11"
     ],
     [
       "AMD",
@@ -1058,6 +1058,20 @@
       "1.7926E+11"
     ],
     [
+      "NVO",
+      "Novo Nordisk ADR",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "1.7618E+11"
+    ],
+    [
       "TMUS",
       "T-Mobile US Inc",
       null,
@@ -1070,20 +1084,6 @@
       null,
       null,
       "1.7474E+11"
-    ],
-    [
-      "NVO",
-      "Novo Nordisk ADR",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "1.7455E+11"
     ],
     [
       "NEE",
@@ -1279,7 +1279,7 @@
       null,
       null,
       null,
-      "1.3105E+11"
+      "1.3103E+11"
     ],
     [
       "PGR",
@@ -1293,7 +1293,7 @@
       null,
       null,
       null,
-      "1.3061E+11"
+      "1.3052E+11"
     ],
     [
       "MO",
@@ -2833,7 +2833,7 @@
       null,
       null,
       null,
-      "600610000"
+      "600620000"
     ],
     [
       "ASPI",
@@ -2875,7 +2875,7 @@
       null,
       null,
       null,
-      "156080000"
+      "156090000"
     ],
     [
       "ETHA",
