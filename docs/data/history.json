@@ -1,9 +1,9 @@
 {
   "id": "history",
   "title": "股票觀察名單（History）",
-  "generatedAt": "2026-12-20T02:04:08.819Z",
-  "sourceFile": "final_stock_data-2026-12-20_0040.xlsx",
-  "download": "data/latest/history/final_stock_data-2026-12-20_0040.xlsx",
+  "generatedAt": "2026-12-21T02:24:54.459Z",
+  "sourceFile": "final_stock_data-2026-12-21_0104.xlsx",
+  "download": "data/latest/history/final_stock_data-2026-12-21_0104.xlsx",
   "rows": [
     [
       "Ticker",

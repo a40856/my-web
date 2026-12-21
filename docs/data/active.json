@@ -1,9 +1,9 @@
 {
   "id": "active",
   "title": "熱門期權（Active）",
-  "generatedAt": "2026-12-20T02:04:08.800Z",
-  "sourceFile": "Mostactive-2026-12-20-2026-12-20_0040.xlsx",
-  "download": "data/latest/active/Mostactive-2026-12-20-2026-12-20_0040.xlsx",
+  "generatedAt": "2026-12-21T02:24:54.433Z",
+  "sourceFile": "Mostactive-2026-12-21-2026-12-21_0104.xlsx",
+  "download": "data/latest/active/Mostactive-2026-12-21-2026-12-21_0104.xlsx",
   "rows": [
     [
       "Symbol",
@@ -31035,9 +31035,9 @@
       "EWT",
       "69.22",
       "2027-03-18",
-      "3.10  -0.10 (-3.12%)",
+      "3.10  -0.10 (-3.13%)",
       "-0.10",
-      "-3.12%",
+      "-3.13%",
       "3.00",
       "3.30",
       "2,877",
