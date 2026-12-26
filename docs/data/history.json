@@ -1,9 +1,9 @@
 {
   "id": "history",
   "title": "股票觀察名單（History）",
-  "generatedAt": "2026-12-25T03:15:59.323Z",
-  "sourceFile": "final_stock_data-2026-12-25_0220.xlsx",
-  "download": "data/latest/history/final_stock_data-2026-12-25_0220.xlsx",
+  "generatedAt": "2026-12-26T03:12:34.174Z",
+  "sourceFile": "final_stock_data-2026-12-26_0211.xlsx",
+  "download": "data/latest/history/final_stock_data-2026-12-26_0211.xlsx",
   "rows": [
     [
       "Ticker",
@@ -89,7 +89,7 @@
       null,
       null,
       null,
-      "3.56148E+12"
+      "3.55973E+12"
     ],
     [
       "MSFT",
@@ -215,7 +215,7 @@
       null,
       null,
       null,
-      "1.24933E+12"
+      "1.24899E+12"
     ],
     [
       "WMT",
@@ -607,7 +607,7 @@
       null,
       null,
       null,
-      "2.7533E+11"
+      "2.748E+11"
     ],
     [
       "TMO",
@@ -1069,7 +1069,7 @@
       null,
       null,
       null,
-      "1.7954E+11"
+      "1.7805E+11"
     ],
     [
       "QCOM",
