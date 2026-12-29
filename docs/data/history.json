@@ -1,9 +1,9 @@
 {
   "id": "history",
   "title": "股票觀察名單（History）",
-  "generatedAt": "2026-12-28T03:01:06.571Z",
-  "sourceFile": "final_stock_data-2026-12-28_0204.xlsx",
-  "download": "data/latest/history/final_stock_data-2026-12-28_0204.xlsx",
+  "generatedAt": "2026-12-29T04:47:09.076Z",
+  "sourceFile": "final_stock_data-2026-12-29_0415.xlsx",
+  "download": "data/latest/history/final_stock_data-2026-12-29_0415.xlsx",
   "rows": [
     [
       "Ticker",
@@ -75,7 +75,7 @@
       null,
       null,
       null,
-      "5.02334E+12"
+      "4.99558E+12"
     ],
     [
       "GOOG",
@@ -89,7 +89,7 @@
       null,
       null,
       null,
-      "3.55973E+12"
+      "3.51739E+12"
     ],
     [
       "MSFT",
@@ -103,7 +103,7 @@
       null,
       null,
       null,
-      "3.46529E+12"
+      "3.44375E+12"
     ],
     [
       "NVDA",
@@ -117,7 +117,7 @@
       null,
       null,
       null,
-      "3.40392E+12"
+      "3.4044E+12"
     ],
     [
       "AMZN",
@@ -131,7 +131,7 @@
       null,
       null,
       null,
-      "2.96507E+12"
+      "2.96323E+12"
     ],
     [
       "AVGO",
@@ -145,7 +145,7 @@
       null,
       null,
       null,
-      "1.90584E+12"
+      "1.9333E+12"
     ],
     [
       "META",
@@ -159,7 +159,7 @@
       null,
       null,
       null,
-      "1.88367E+12"
+      "1.86378E+12"
     ],
     [
       "TSM",
@@ -173,7 +173,7 @@
       null,
       null,
       null,
-      "1.80547E+12"
+      "1.80505E+12"
     ],
     [
       "TSLA",
@@ -187,7 +187,7 @@
       null,
       null,
       null,
-      "1.55549E+12"
+      "1.52509E+12"
     ],
     [
       "LLY",
@@ -201,7 +201,7 @@
       null,
       null,
       null,
-      "1.26983E+12"
+      "1.26647E+12"
     ],
     [
       "BRK-B",
@@ -215,7 +215,7 @@
       null,
       null,
       null,
-      "1.24899E+12"
+      "1.25186E+12"
     ],
     [
       "WMT",
@@ -229,7 +229,7 @@
       null,
       null,
       null,
-      "9.8751E+11"
+      "9.845E+11"
     ],
     [
       "MU",
@@ -243,7 +243,7 @@
       null,
       null,
       null,
-      "8.5951E+11"
+      "8.4376E+11"
     ],
     [
       "V",
@@ -257,7 +257,7 @@
       null,
       null,
       null,
-      "8.29E+11"
+      "8.2839E+11"
     ],
     [
       "JPM",
@@ -271,7 +271,7 @@
       null,
       null,
       null,
-      "8.2722E+11"
+      "8.2701E+11"
     ],
     [
       "AMD",
@@ -285,7 +285,7 @@
       null,
       null,
       null,
-      "7.8905E+11"
+      "7.9402E+11"
     ],
     [
       "XOM",
@@ -299,7 +299,7 @@
       null,
       null,
       null,
-      "6.5333E+11"
+      "6.5839E+11"
     ],
     [
       "JNJ",
@@ -313,7 +313,7 @@
       null,
       null,
       null,
-      "6.2051E+11"
+      "6.2381E+11"
     ],
     [
       "MA",
@@ -327,21 +327,7 @@
       null,
       null,
       null,
-      "5.9718E+11"
-    ],
-    [
-      "CSCO",
-      "Cisco Systems Inc",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "5.2525E+11"
+      "5.9415E+11"
     ],
     [
       "ASML",
@@ -355,7 +341,21 @@
       null,
       null,
       null,
-      "5.1821E+11"
+      "5.404E+11"
+    ],
+    [
+      "CSCO",
+      "Cisco Systems Inc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "5.2119E+11"
     ],
     [
       "ABBV",
@@ -369,7 +369,7 @@
       null,
       null,
       null,
-      "5.1724E+11"
+      "5.1828E+11"
     ],
     [
       "PLTR",
@@ -383,7 +383,7 @@
       null,
       null,
       null,
-      "5.0156E+11"
+      "4.9833E+11"
     ],
     [
       "COST",
@@ -397,7 +397,7 @@
       null,
       null,
       null,
-      "4.6677E+11"
+      "4.6733E+11"
     ],
     [
       "CVX",
@@ -411,7 +411,7 @@
       null,
       null,
       null,
-      "4.1221E+11"
+      "4.1905E+11"
     ],
     [
       "PANW",
@@ -425,21 +425,7 @@
       null,
       null,
       null,
-      "4.1128E+11"
-    ],
-    [
-      "PG",
-      "Procter & Gamble Co",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "4.0907E+11"
+      "4.1059E+11"
     ],
     [
       "KO",
@@ -453,11 +439,11 @@
       null,
       null,
       null,
-      "4.0468E+11"
+      "4.0808E+11"
     ],
     [
-      "ORCL",
-      "Oracle Corp",
+      "PG",
+      "Procter & Gamble Co",
       null,
       null,
       null,
@@ -467,7 +453,7 @@
       null,
       null,
       null,
-      "3.7686E+11"
+      "4.0642E+11"
     ],
     [
       "GE",
@@ -481,7 +467,21 @@
       null,
       null,
       null,
-      "3.7213E+11"
+      "3.7121E+11"
+    ],
+    [
+      "ORCL",
+      "Oracle Corp",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "3.6954E+11"
     ],
     [
       "MRK",
@@ -495,7 +495,7 @@
       null,
       null,
       null,
-      "3.4232E+11"
+      "3.4075E+11"
     ],
     [
       "HD",
@@ -509,7 +509,7 @@
       null,
       null,
       null,
-      "3.3169E+11"
+      "3.3084E+11"
     ],
     [
       "BAC",
@@ -523,7 +523,7 @@
       null,
       null,
       null,
-      "3.2741E+11"
+      "3.259E+11"
     ],
     [
       "UNH",
@@ -537,7 +537,7 @@
       null,
       null,
       null,
-      "3.1392E+11"
+      "3.1828E+11"
     ],
     [
       "PM",
@@ -551,7 +551,7 @@
       null,
       null,
       null,
-      "2.8737E+11"
+      "2.8944E+11"
     ],
     [
       "RTX",
@@ -565,7 +565,7 @@
       null,
       null,
       null,
-      "2.8524E+11"
+      "2.8372E+11"
     ],
     [
       "NVS",
@@ -579,7 +579,7 @@
       null,
       null,
       null,
-      "2.7925E+11"
+      "2.781E+11"
     ],
     [
       "AZN",
@@ -593,7 +593,7 @@
       null,
       null,
       null,
-      "2.7679E+11"
+      "2.7634E+11"
     ],
     [
       "SHEL",
@@ -607,63 +607,7 @@
       null,
       null,
       null,
-      "2.748E+11"
-    ],
-    [
-      "TMO",
-      "Thermo Fisher Scientific Inc",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "2.6984E+11"
-    ],
-    [
-      "CAT",
-      "Caterpillar Inc",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "2.6942E+11"
-    ],
-    [
-      "NFLX",
-      "Netflix Inc",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "2.6933E+11"
-    ],
-    [
-      "IBM",
-      "International Business Machines Corp",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "2.6892E+11"
+      "2.7612E+11"
     ],
     [
       "TXN",
@@ -677,7 +621,35 @@
       null,
       null,
       null,
-      "2.6837E+11"
+      "2.6974E+11"
+    ],
+    [
+      "TMO",
+      "Thermo Fisher Scientific Inc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "2.6946E+11"
+    ],
+    [
+      "CAT",
+      "Caterpillar Inc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "2.6829E+11"
     ],
     [
       "CRWD",
@@ -691,7 +663,35 @@
       null,
       null,
       null,
-      "2.6758E+11"
+      "2.6721E+11"
+    ],
+    [
+      "IBM",
+      "International Business Machines Corp",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "2.6633E+11"
+    ],
+    [
+      "NFLX",
+      "Netflix Inc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "2.6527E+11"
     ],
     [
       "MS",
@@ -705,7 +705,7 @@
       null,
       null,
       null,
-      "2.6362E+11"
+      "2.6251E+11"
     ],
     [
       "TM",
@@ -719,7 +719,7 @@
       null,
       null,
       null,
-      "2.6081E+11"
+      "2.5804E+11"
     ],
     [
       "AMGN",
@@ -733,35 +733,7 @@
       null,
       null,
       null,
-      "2.5771E+11"
-    ],
-    [
-      "WFC",
-      "Wells Fargo & Co",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "2.3967E+11"
-    ],
-    [
-      "GS",
-      "Goldman Sachs Group Inc",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "2.3628E+11"
+      "2.5684E+11"
     ],
     [
       "AMAT",
@@ -775,7 +747,35 @@
       null,
       null,
       null,
-      "2.3419E+11"
+      "2.3928E+11"
+    ],
+    [
+      "WFC",
+      "Wells Fargo & Co",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "2.3898E+11"
+    ],
+    [
+      "GS",
+      "Goldman Sachs Group Inc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "2.3576E+11"
     ],
     [
       "LIN",
@@ -789,63 +789,7 @@
       null,
       null,
       null,
-      "2.3333E+11"
-    ],
-    [
-      "DIS",
-      "Walt Disney Co",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "2.3275E+11"
-    ],
-    [
-      "SHOP",
-      "Shopify Inc",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "2.3164E+11"
-    ],
-    [
-      "SAP",
-      "Sap SE ADR",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "2.3148E+11"
-    ],
-    [
-      "DELL",
-      "Dell Technologies Inc",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "2.3053E+11"
+      "2.3426E+11"
     ],
     [
       "LRCX",
@@ -859,7 +803,63 @@
       null,
       null,
       null,
-      "2.2366E+11"
+      "2.3226E+11"
+    ],
+    [
+      "SAP",
+      "Sap SE ADR",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "2.3122E+11"
+    ],
+    [
+      "DIS",
+      "Walt Disney Co",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "2.311E+11"
+    ],
+    [
+      "SHOP",
+      "Shopify Inc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "2.2531E+11"
+    ],
+    [
+      "DELL",
+      "Dell Technologies Inc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "2.2299E+11"
     ],
     [
       "GEV",
@@ -873,7 +873,7 @@
       null,
       null,
       null,
-      "2.1538E+11"
+      "2.16E+11"
     ],
     [
       "VZ",
@@ -887,7 +887,7 @@
       null,
       null,
       null,
-      "2.1258E+11"
+      "2.1274E+11"
     ],
     [
       "BABA",
@@ -901,7 +901,7 @@
       null,
       null,
       null,
-      "2.1233E+11"
+      "2.0728E+11"
     ],
     [
       "AXP",
@@ -915,7 +915,7 @@
       null,
       null,
       null,
-      "2.0563E+11"
+      "2.0577E+11"
     ],
     [
       "GILD",
@@ -929,7 +929,7 @@
       null,
       null,
       null,
-      "2.0258E+11"
+      "2.054E+11"
     ],
     [
       "MCD",
@@ -943,7 +943,7 @@
       null,
       null,
       null,
-      "2.0258E+11"
+      "2.0313E+11"
     ],
     [
       "ARM",
@@ -957,7 +957,7 @@
       null,
       null,
       null,
-      "1.9773E+11"
+      "2.0022E+11"
     ],
     [
       "PEP",
@@ -971,7 +971,7 @@
       null,
       null,
       null,
-      "1.9341E+11"
+      "1.9261E+11"
     ],
     [
       "TTE",
@@ -985,7 +985,7 @@
       null,
       null,
       null,
-      "1.8739E+11"
+      "1.8808E+11"
     ],
     [
       "ABT",
@@ -999,7 +999,7 @@
       null,
       null,
       null,
-      "1.871E+11"
+      "1.8622E+11"
     ],
     [
       "C",
@@ -1013,7 +1013,7 @@
       null,
       null,
       null,
-      "1.8575E+11"
+      "1.8547E+11"
     ],
     [
       "BLK",
@@ -1027,21 +1027,7 @@
       null,
       null,
       null,
-      "1.8504E+11"
-    ],
-    [
-      "TMUS",
-      "T-Mobile US Inc",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "1.8314E+11"
+      "1.8496E+11"
     ],
     [
       "KLAC",
@@ -1055,7 +1041,7 @@
       null,
       null,
       null,
-      "1.8059E+11"
+      "1.8471E+11"
     ],
     [
       "NVO",
@@ -1069,11 +1055,11 @@
       null,
       null,
       null,
-      "1.7805E+11"
+      "1.8227E+11"
     ],
     [
-      "QCOM",
-      "Qualcomm Inc",
+      "TMUS",
+      "T-Mobile US Inc",
       null,
       null,
       null,
@@ -1083,7 +1069,7 @@
       null,
       null,
       null,
-      "1.764E+11"
+      "1.814E+11"
     ],
     [
       "NEE",
@@ -1097,7 +1083,21 @@
       null,
       null,
       null,
-      "1.7607E+11"
+      "1.7647E+11"
+    ],
+    [
+      "QCOM",
+      "Qualcomm Inc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "1.7592E+11"
     ],
     [
       "DE",
@@ -1111,7 +1111,7 @@
       null,
       null,
       null,
-      "1.7289E+11"
+      "1.7236E+11"
     ],
     [
       "DHR",
@@ -1125,7 +1125,7 @@
       null,
       null,
       null,
-      "1.6849E+11"
+      "1.6821E+11"
     ],
     [
       "APP",
@@ -1139,21 +1139,7 @@
       null,
       null,
       null,
-      "1.6753E+11"
-    ],
-    [
-      "SCHW",
-      "Charles Schwab Corp",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "1.649E+11"
+      "1.6535E+11"
     ],
     [
       "T",
@@ -1167,7 +1153,21 @@
       null,
       null,
       null,
-      "1.6464E+11"
+      "1.6491E+11"
+    ],
+    [
+      "SCHW",
+      "Charles Schwab Corp",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "1.6432E+11"
     ],
     [
       "ISRG",
@@ -1181,7 +1181,7 @@
       null,
       null,
       null,
-      "1.5193E+11"
+      "1.5128E+11"
     ],
     [
       "LMT",
@@ -1195,7 +1195,7 @@
       null,
       null,
       null,
-      "1.4433E+11"
+      "1.4406E+11"
     ],
     [
       "BX",
@@ -1209,7 +1209,7 @@
       null,
       null,
       null,
-      "1.4278E+11"
+      "1.4226E+11"
     ],
     [
       "NET",
@@ -1223,7 +1223,7 @@
       null,
       null,
       null,
-      "1.4127E+11"
+      "1.4017E+11"
     ],
     [
       "CB",
@@ -1237,7 +1237,7 @@
       null,
       null,
       null,
-      "1.3869E+11"
+      "1.39E+11"
     ],
     [
       "SPGI",
@@ -1251,7 +1251,7 @@
       null,
       null,
       null,
-      "1.363E+11"
+      "1.3643E+11"
     ],
     [
       "WDC",
@@ -1265,7 +1265,7 @@
       null,
       null,
       null,
-      "1.3467E+11"
+      "1.3418E+11"
     ],
     [
       "ACN",
@@ -1279,7 +1279,7 @@
       null,
       null,
       null,
-      "1.3315E+11"
+      "1.3413E+11"
     ],
     [
       "PGR",
@@ -1293,7 +1293,7 @@
       null,
       null,
       null,
-      "1.3304E+11"
+      "1.3341E+11"
     ],
     [
       "PLD",
@@ -1307,7 +1307,7 @@
       null,
       null,
       null,
-      "1.2899E+11"
+      "1.2916E+11"
     ],
     [
       "MO",
@@ -1321,7 +1321,7 @@
       null,
       null,
       null,
-      "1.2878E+11"
+      "1.2902E+11"
     ],
     [
       "BA",
@@ -1335,21 +1335,7 @@
       null,
       null,
       null,
-      "1.2855E+11"
-    ],
-    [
-      "PDD",
-      "PDD Holdings Inc ADR",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "1.2829E+11"
+      "1.2817E+11"
     ],
     [
       "SPOT",
@@ -1363,11 +1349,11 @@
       null,
       null,
       null,
-      "1.2798E+11"
+      "1.2755E+11"
     ],
     [
-      "UBER",
-      "Uber Technologies Inc",
+      "PDD",
+      "PDD Holdings Inc ADR",
       null,
       null,
       null,
@@ -1377,7 +1363,7 @@
       null,
       null,
       null,
-      "1.2592E+11"
+      "1.2717E+11"
     ],
     [
       "ADP",
@@ -1391,7 +1377,21 @@
       null,
       null,
       null,
-      "1.2537E+11"
+      "1.2603E+11"
+    ],
+    [
+      "UBER",
+      "Uber Technologies Inc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "1.2427E+11"
     ],
     [
       "CRM",
@@ -1405,7 +1405,7 @@
       null,
       null,
       null,
-      "1.2471E+11"
+      "1.242E+11"
     ],
     [
       "LOW",
@@ -1419,7 +1419,7 @@
       null,
       null,
       null,
-      "1.2309E+11"
+      "1.2328E+11"
     ],
     [
       "SBUX",
@@ -1433,21 +1433,7 @@
       null,
       null,
       null,
-      "1.216E+11"
-    ],
-    [
-      "MDT",
-      "Medtronic Plc",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "1.156E+11"
+      "1.2301E+11"
     ],
     [
       "BMY",
@@ -1461,7 +1447,21 @@
       null,
       null,
       null,
-      "1.1555E+11"
+      "1.1637E+11"
+    ],
+    [
+      "MDT",
+      "Medtronic Plc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "1.1474E+11"
     ],
     [
       "BKNG",
@@ -1475,7 +1475,7 @@
       null,
       null,
       null,
-      "1.1379E+11"
+      "1.1273E+11"
     ],
     [
       "ABNB",
@@ -1489,35 +1489,7 @@
       null,
       null,
       null,
-      "1.1017E+11"
-    ],
-    [
-      "REGN",
-      "Regeneron Pharmaceuticals Inc",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "1.0855E+11"
-    ],
-    [
-      "HCA",
-      "HCA Healthcare Inc",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "1.0768E+11"
+      "1.0887E+11"
     ],
     [
       "SNOW",
@@ -1531,7 +1503,35 @@
       null,
       null,
       null,
-      "1.0631E+11"
+      "1.0768E+11"
+    ],
+    [
+      "REGN",
+      "Regeneron Pharmaceuticals Inc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "1.0757E+11"
+    ],
+    [
+      "HCA",
+      "HCA Healthcare Inc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "1.0733E+11"
     ],
     [
       "EQIX",
@@ -1545,7 +1545,7 @@
       null,
       null,
       null,
-      "1.0621E+11"
+      "1.0667E+11"
     ],
     [
       "MMC",
@@ -1559,7 +1559,7 @@
       null,
       null,
       null,
-      "1.019E+11"
+      "1.0211E+11"
     ],
     [
       "ICE",
@@ -1573,21 +1573,7 @@
       null,
       null,
       null,
-      "1.0165E+11"
-    ],
-    [
-      "MRNA",
-      "Moderna Inc",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "1.015E+11"
+      "1.0173E+11"
     ],
     [
       "SNDK",
@@ -1601,7 +1587,7 @@
       null,
       null,
       null,
-      "99560000000"
+      "99830000000"
     ],
     [
       "UPS",
@@ -1615,7 +1601,7 @@
       null,
       null,
       null,
-      "98030000000"
+      "98250000000"
     ],
     [
       "MMM",
@@ -1629,7 +1615,21 @@
       null,
       null,
       null,
-      "96620000000"
+      "97830000000"
+    ],
+    [
+      "MRNA",
+      "Moderna Inc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "95010000000"
     ],
     [
       "GLW",
@@ -1643,7 +1643,7 @@
       null,
       null,
       null,
-      "92260000000"
+      "92230000000"
     ],
     [
       "ELV",
@@ -1657,7 +1657,7 @@
       null,
       null,
       null,
-      "83730000000"
+      "84290000000"
     ],
     [
       "USB",
@@ -1671,21 +1671,7 @@
       null,
       null,
       null,
-      "83460000000"
-    ],
-    [
-      "RCL",
-      "Royal Caribbean Group",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "82770000000"
+      "83320000000"
     ],
     [
       "NOC",
@@ -1699,7 +1685,21 @@
       null,
       null,
       null,
-      "82720000000"
+      "82430000000"
+    ],
+    [
+      "RCL",
+      "Royal Caribbean Group",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "80860000000"
     ],
     [
       "ADBE",
@@ -1713,7 +1713,7 @@
       null,
       null,
       null,
-      "81460000000"
+      "80660000000"
     ],
     [
       "MELI",
@@ -1727,7 +1727,7 @@
       null,
       null,
       null,
-      "77560000000"
+      "76840000000"
     ],
     [
       "GM",
@@ -1741,7 +1741,7 @@
       null,
       null,
       null,
-      "77330000000"
+      "76620000000"
     ],
     [
       "CL",
@@ -1755,7 +1755,7 @@
       null,
       null,
       null,
-      "76560000000"
+      "76090000000"
     ],
     [
       "INTU",
@@ -1769,21 +1769,7 @@
       null,
       null,
       null,
-      "74930000000"
-    ],
-    [
-      "RACE",
-      "Ferrari NV",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "73060000000"
+      "73750000000"
     ],
     [
       "TGT",
@@ -1797,7 +1783,21 @@
       null,
       null,
       null,
-      "71510000000"
+      "73420000000"
+    ],
+    [
+      "RACE",
+      "Ferrari NV",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "72610000000"
     ],
     [
       "VRT",
@@ -1811,7 +1811,7 @@
       null,
       null,
       null,
-      "71450000000"
+      "72230000000"
     ],
     [
       "DDOG",
@@ -1825,21 +1825,7 @@
       null,
       null,
       null,
-      "71080000000"
-    ],
-    [
-      "CI",
-      "Cigna Group",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "69750000000"
+      "70250000000"
     ],
     [
       "SLB",
@@ -1853,7 +1839,21 @@
       null,
       null,
       null,
-      "69420000000"
+      "69960000000"
+    ],
+    [
+      "CI",
+      "Cigna Group",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "69950000000"
     ],
     [
       "APO",
@@ -1867,7 +1867,7 @@
       null,
       null,
       null,
-      "68910000000"
+      "69680000000"
     ],
     [
       "NU",
@@ -1881,7 +1881,7 @@
       null,
       null,
       null,
-      "64880000000"
+      "64010000000"
     ],
     [
       "EW",
@@ -1895,7 +1895,7 @@
       null,
       null,
       null,
-      "61020000000"
+      "60600000000"
     ],
     [
       "OXY",
@@ -1909,21 +1909,7 @@
       null,
       null,
       null,
-      "52530000000"
-    ],
-    [
-      "F",
-      "Ford Motor Co",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "50910000000"
+      "53050000000"
     ],
     [
       "VST",
@@ -1937,7 +1923,21 @@
       null,
       null,
       null,
-      "50480000000"
+      "50230000000"
+    ],
+    [
+      "F",
+      "Ford Motor Co",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "50110000000"
     ],
     [
       "NKE",
@@ -1951,7 +1951,7 @@
       null,
       null,
       null,
-      "49450000000"
+      "50040000000"
     ],
     [
       "ZS",
@@ -1965,7 +1965,7 @@
       null,
       null,
       null,
-      "47500000000"
+      "47570000000"
     ],
     [
       "PYPL",
@@ -1979,21 +1979,7 @@
       null,
       null,
       null,
-      "47490000000"
-    ],
-    [
-      "CMG",
-      "Chipotle Mexican Grill",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "47020000000"
+      "47190000000"
     ],
     [
       "MSCI",
@@ -2007,11 +1993,11 @@
       null,
       null,
       null,
-      "46760000000"
+      "46640000000"
     ],
     [
-      "ADSK",
-      "Autodesk Inc",
+      "CMG",
+      "Chipotle Mexican Grill",
       null,
       null,
       null,
@@ -2021,7 +2007,7 @@
       null,
       null,
       null,
-      "45480000000"
+      "46600000000"
     ],
     [
       "XYZ",
@@ -2035,7 +2021,21 @@
       null,
       null,
       null,
-      "44950000000"
+      "45210000000"
+    ],
+    [
+      "ADSK",
+      "Autodesk Inc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "45110000000"
     ],
     [
       "SE",
@@ -2049,7 +2049,7 @@
       null,
       null,
       null,
-      "42700000000"
+      "42370000000"
     ],
     [
       "CCL",
@@ -2063,7 +2063,7 @@
       null,
       null,
       null,
-      "40730000000"
+      "39940000000"
     ],
     [
       "WDAY",
@@ -2077,21 +2077,7 @@
       null,
       null,
       null,
-      "39760000000"
-    ],
-    [
-      "RKLB",
-      "Rocket Lab Corp",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "38070000000"
+      "39590000000"
     ],
     [
       "EL",
@@ -2105,7 +2091,21 @@
       null,
       null,
       null,
-      "37710000000"
+      "37070000000"
+    ],
+    [
+      "RKLB",
+      "Rocket Lab Corp",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "36560000000"
     ],
     [
       "ALAB",
@@ -2119,7 +2119,7 @@
       null,
       null,
       null,
-      "36190000000"
+      "36500000000"
     ],
     [
       "ILMN",
@@ -2133,7 +2133,7 @@
       null,
       null,
       null,
-      "35190000000"
+      "35410000000"
     ],
     [
       "ZTS",
@@ -2147,7 +2147,7 @@
       null,
       null,
       null,
-      "34270000000"
+      "34260000000"
     ],
     [
       "JD",
@@ -2161,7 +2161,7 @@
       null,
       null,
       null,
-      "32860000000"
+      "32980000000"
     ],
     [
       "CRWV",
@@ -2175,7 +2175,7 @@
       null,
       null,
       null,
-      "32130000000"
+      "32540000000"
     ],
     [
       "NBIS",
@@ -2189,35 +2189,7 @@
       null,
       null,
       null,
-      "27880000000"
-    ],
-    [
-      "MSTR",
-      "Strategy Inc",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "27830000000"
-    ],
-    [
-      "TWLO",
-      "Twilio Inc",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "27270000000"
+      "27490000000"
     ],
     [
       "FI",
@@ -2231,7 +2203,35 @@
       null,
       null,
       null,
-      "26950000000"
+      "27150000000"
+    ],
+    [
+      "TWLO",
+      "Twilio Inc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "26960000000"
+    ],
+    [
+      "MSTR",
+      "Strategy Inc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "26860000000"
     ],
     [
       "COIN",
@@ -2245,7 +2245,7 @@
       null,
       null,
       null,
-      "26930000000"
+      "25970000000"
     ],
     [
       "ZM",
@@ -2259,7 +2259,7 @@
       null,
       null,
       null,
-      "25610000000"
+      "25530000000"
     ],
     [
       "CHTR",
@@ -2273,7 +2273,7 @@
       null,
       null,
       null,
-      "23790000000"
+      "23920000000"
     ],
     [
       "AFRM",
@@ -2287,7 +2287,7 @@
       null,
       null,
       null,
-      "23330000000"
+      "23180000000"
     ],
     [
       "RDDT",
@@ -2301,7 +2301,7 @@
       null,
       null,
       null,
-      "22260000000"
+      "21640000000"
     ],
     [
       "SMCI",
@@ -2315,7 +2315,7 @@
       null,
       null,
       null,
-      "18310000000"
+      "17680000000"
     ],
     [
       "SOFI",
@@ -2329,7 +2329,7 @@
       null,
       null,
       null,
-      "17340000000"
+      "17070000000"
     ],
     [
       "FSLR",
@@ -2343,7 +2343,7 @@
       null,
       null,
       null,
-      "16100000000"
+      "16120000000"
     ],
     [
       "DKNG",
@@ -2357,7 +2357,7 @@
       null,
       null,
       null,
-      "15780000000"
+      "15980000000"
     ],
     [
       "IONQ",
@@ -2371,49 +2371,7 @@
       null,
       null,
       null,
-      "14360000000"
-    ],
-    [
-      "CRCL",
-      "Circle Internet Group Inc",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "12290000000"
-    ],
-    [
-      "S",
-      "SentinelOne Inc",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "11990000000"
-    ],
-    [
-      "PINS",
-      "Pinterest Inc",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "11820000000"
+      "13690000000"
     ],
     [
       "TXRH",
@@ -2427,7 +2385,49 @@
       null,
       null,
       null,
-      "11680000000"
+      "12080000000"
+    ],
+    [
+      "S",
+      "SentinelOne Inc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "12080000000"
+    ],
+    [
+      "CRCL",
+      "Circle Internet Group Inc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "11870000000"
+    ],
+    [
+      "PINS",
+      "Pinterest Inc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "11760000000"
     ],
     [
       "GRAB",
@@ -2441,7 +2441,7 @@
       null,
       null,
       null,
-      "11100000000"
+      "10940000000"
     ],
     [
       "GRAB",
@@ -2455,7 +2455,7 @@
       null,
       null,
       null,
-      "11100000000"
+      "10940000000"
     ],
     [
       "CELH",
@@ -2469,7 +2469,7 @@
       null,
       null,
       null,
-      "8610000000"
+      "8280000000"
     ],
     [
       "OSCR",
@@ -2483,7 +2483,7 @@
       null,
       null,
       null,
-      "8020000000"
+      "7900000000"
     ],
     [
       "PRMB",
@@ -2497,7 +2497,7 @@
       null,
       null,
       null,
-      "7840000000"
+      "7670000000"
     ],
     [
       "AVAV",
@@ -2511,7 +2511,7 @@
       null,
       null,
       null,
-      "6880000000"
+      "6640000000"
     ],
     [
       "Z",
@@ -2539,7 +2539,7 @@
       null,
       null,
       null,
-      "5830000000"
+      "5930000000"
     ],
     [
       "BROS",
@@ -2553,7 +2553,7 @@
       null,
       null,
       null,
-      "5680000000"
+      "5760000000"
     ],
     [
       "MBLY",
@@ -2567,7 +2567,7 @@
       null,
       null,
       null,
-      "4060000000"
+      "4140000000"
     ],
     [
       "OKLO",
@@ -2581,7 +2581,7 @@
       null,
       null,
       null,
-      "4050000000"
+      "3990000000"
     ],
     [
       "CRSP",
@@ -2595,21 +2595,7 @@
       null,
       null,
       null,
-      "3900000000"
-    ],
-    [
-      "RGTI",
-      "Rigetti Computing Inc",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      "3700000000"
+      "3840000000"
     ],
     [
       "APLD",
@@ -2623,11 +2609,11 @@
       null,
       null,
       null,
-      "3560000000"
+      "3600000000"
     ],
     [
-      "TMDX",
-      "Transmedics Group Inc",
+      "RGTI",
+      "Rigetti Computing Inc",
       null,
       null,
       null,
@@ -2637,7 +2623,7 @@
       null,
       null,
       null,
-      "3430000000"
+      "3510000000"
     ],
     [
       "LMND",
@@ -2651,7 +2637,21 @@
       null,
       null,
       null,
-      "3380000000"
+      "3410000000"
+    ],
+    [
+      "TMDX",
+      "Transmedics Group Inc",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "3410000000"
     ],
     [
       "FSLY",
@@ -2679,7 +2679,7 @@
       null,
       null,
       null,
-      "3110000000"
+      "3010000000"
     ],
     [
       "ONDS",
@@ -2693,7 +2693,7 @@
       null,
       null,
       null,
-      "3060000000"
+      "2920000000"
     ],
     [
       "PENN",
@@ -2707,7 +2707,7 @@
       null,
       null,
       null,
-      "2340000000"
+      "2380000000"
     ],
     [
       "MARA",
@@ -2721,7 +2721,7 @@
       null,
       null,
       null,
-      "1900000000"
+      "1920000000"
     ],
     [
       "UPST",
@@ -2735,7 +2735,7 @@
       null,
       null,
       null,
-      "1820000000"
+      "1770000000"
     ],
     [
       "LEU",
@@ -2749,7 +2749,7 @@
       null,
       null,
       null,
-      "1640000000"
+      "1630000000"
     ],
     [
       "TDOC",
@@ -2763,7 +2763,7 @@
       null,
       null,
       null,
-      "1550000000"
+      "1490000000"
     ],
     [
       "SMR",
@@ -2777,7 +2777,7 @@
       null,
       null,
       null,
-      "1300000000"
+      "1310000000"
     ],
     [
       "QUBT",
@@ -2791,7 +2791,7 @@
       null,
       null,
       null,
-      "1260000000"
+      "1190000000"
     ],
     [
       "FLNC",
@@ -2805,7 +2805,7 @@
       null,
       null,
       null,
-      "1190000000"
+      "1170000000"
     ],
     [
       "AI",
@@ -2819,7 +2819,7 @@
       null,
       null,
       null,
-      "782500000"
+      "775970000"
     ],
     [
       "UMAC",
@@ -2833,7 +2833,7 @@
       null,
       null,
       null,
-      "633840000"
+      "639550000"
     ],
     [
       "NNE",
@@ -2847,7 +2847,7 @@
       null,
       null,
       null,
-      "426450000"
+      "427530000"
     ],
     [
       "ASPI",
@@ -2861,7 +2861,7 @@
       null,
       null,
       null,
-      "411400000"
+      "375560000"
     ],
     [
       "RR",
@@ -2875,7 +2875,7 @@
       null,
       null,
       null,
-      "171080000"
+      "153500000"
     ],
     [
       "ETHA",
