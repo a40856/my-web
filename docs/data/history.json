@@ -1,9 +1,9 @@
 {
   "id": "history",
   "title": "股票觀察名單（History）",
-  "generatedAt": "2027-01-01T03:54:06.500Z",
-  "sourceFile": "final_stock_data-2027-01-01_0237.xlsx",
-  "download": "data/latest/history/final_stock_data-2027-01-01_0237.xlsx",
+  "generatedAt": "2027-01-02T03:34:03.783Z",
+  "sourceFile": "final_stock_data-2027-01-02_0234.xlsx",
+  "download": "data/latest/history/final_stock_data-2027-01-02_0234.xlsx",
   "rows": [
     [
       "Ticker",
@@ -89,7 +89,7 @@
       null,
       null,
       null,
-      "3.41853E+12"
+      "3.41799E+12"
     ],
     [
       "MSFT",
@@ -215,7 +215,7 @@
       null,
       null,
       null,
-      "1.24674E+12"
+      "1.24663E+12"
     ],
     [
       "WMT",
@@ -1027,7 +1027,7 @@
       null,
       null,
       null,
-      "1.7938E+11"
+      "1.7997E+11"
     ],
     [
       "BLK",
@@ -1951,7 +1951,7 @@
       null,
       null,
       null,
-      "48180000000"
+      "48240000000"
     ],
     [
       "VST",
@@ -2833,7 +2833,7 @@
       null,
       null,
       null,
-      "584520000"
+      "584530000"
     ],
     [
       "NNE",
@@ -2847,7 +2847,7 @@
       null,
       null,
       null,
-      "417820000"
+      "417810000"
     ],
     [
       "ASPI",
@@ -2861,7 +2861,7 @@
       null,
       null,
       null,
-      "342830000"
+      "342840000"
     ],
     [
       "RR",
